@@ -1,0 +1,7 @@
+langchain-openai
+langgraph
+python-dotenv
+langchain-mcp-adapters
+requests
+beautifulsoup4
+firecrawl-py
